@@ -1,0 +1,39 @@
+﻿<HTML>
+<HEAD>
+<TITLE>CURRICULO DE CARLA</TITLE>
+</HEAD>
+<BODY BACKGROUND=M.JPG BGPROPERTIES=FIXED>
+<H1 ALIGN=CENTER>CURRICULUM VITAE</H1>
+<CENTER><IMG SRC=F.JPG WIDTH=15%></CENTER>
+<BR>
+<MARQUEE><H2>CARLA FRANCIELLE FERREIRA BOMFIM</H2></MARQUEE>
+<CENTER><AUDIO CONTROLS>
+<SOURCE SRC="LL.MP3" TYPE="AUDIO/MPEG">
+</AUDIO>
+</CENTER>
+<H3><I>DADOS PESSOAIS</H3></I>
+<UL>
+<LI>ENDEREÇO: RUA SÃO LOURENÇO, 176
+<LI>EMAIL: CARLAFRANCIELLEFB@GMAIL.COM
+<LI>CELULAR:<A HREF=(75)98276-2202//</a>
+</UL>
+<H3><I>ESCOLARIDADE:</I></H5>
+<UL>
+<LI>TÉCNICO EM NUTRIÇÃO - <A HREF=https://www.instagram.com/cetep.lnab/>CETEP/LNAB</a> - 2015-2019
+<LI> ADMINISTRAÇÃO -<A HREF=https://ifbaiano.edu.br/portal/>IFBAIANO</a> - EM  CURSO
+</UL>
+<H3><I>EXPERIÊNCIA:</I></H3>
+<UL>
+<LI>RECEPCIONISTA -<A HREF=https://laboratorioanalise.com/contato/>LABORATÓRIO ANÁLISE</a> - 2019-2022
+<LI>AUXILIAR ADMINISTRATIVO - <A HREF=https://www.instagram.com/andradenucleodesaude/>CLINICA ANS</a>- 2022-2024
+<LI>TÉCNICA EM NUTRIÇÃO - <A HREF=http://www.flem.org.br/flem//>FLEM</a> - ATUAL
+<H3><I>QUALIFICAÇÕES PROFISSIONAIS:</I></H3>
+<UL>
+<LI>08/2017 Informática - <A HREF=https://www.microlins.com.br//Microlins</a>
+<LI>10/2018 Secretariado - <A HREF=https://www.prepara.com.br//Prepara Cursos</a> 
+<LI>10/2018 Rotinas Administrativas- <A HREF=https://www.prepara.com.br//Prepara Cursos</a> 
+<LI>02/2022 Atendimento ao Público - <A HREF=https://www.ev.org.br//FUNDAÇÃO BRADESCO</a>
+<LI>01/2022 Microsoft Word e Excel 2016 Intermediário - <A HREF=https://www.ev.org.br//FUNDAÇÃO BRADESCO</a>
+</UL>
+</BODY>
+</HTML>
